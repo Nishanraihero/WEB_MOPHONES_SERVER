@@ -1,15 +1,16 @@
 {
-  "name": "stockvision_server",
+  "name": "mophones_server",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "app.js",
   "scripts": {
     "start": "nodemon app.js",
     "test": "mocha --timeout 5000"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["mophones", "ecommerce", "mobile", "server"],
+  "author": "Your Name Here",
   "license": "ISC",
   "type": "commonjs",
+  "description": "Backend server for Mophones, a mobile phone trading platform",
   "dependencies": {
     "axios": "^1.11.0",
     "bcryptjs": "^2.4.3",
@@ -29,7 +30,6 @@
     "validator": "^13.15.15",
     "xss-clean": "^0.1.4"
   },
-  "description": "",
   "devDependencies": {
     "chai": "^5.2.0",
     "chai-http": "^0.2.0",
